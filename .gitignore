@@ -1,0 +1,20 @@
+# MATLAB editor backups and local cache
+*.asv
+*.m~
+.DS_Store
+/results/checkpoints/
+/results/environment.txt
+
+# Raw files are extracted from the two tracked UCI archives
+/Data/spambase.data
+/Data/spambase.names
+/Data/spambase.DOCUMENTATION
+/Data/winequality-red.csv
+/Data/winequality-white.csv
+/Data/winequality.names
+
+# Local LaTeX build products
+*.aux
+*.log
+*.out
+*.synctex.gz

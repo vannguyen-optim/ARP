@@ -1,0 +1,4 @@
+Fold,Method,Priority,ScaleFactor,Aspiration,Threshold,ValidationLoss,Group1Error,Group2Error,Support,TrainingCertificate,TrainingMerit,Status,Violation,Dataset
+5,TunedARP,1,8,0.5,0,1.04865485501325,0.658451322560787,0.717495620542368,6,9.98508310315395e-06,0.255546185800616,certified,0,Wine
+5,PooledLasso,1,NaN,NaN,NaN,NaN,0.638497831213637,0.722881708595593,11,NaN,NaN,validation,NaN,Wine
+5,SeparateLasso,1,NaN,NaN,NaN,NaN,0.643409000907877,0.724267688342173,11,NaN,NaN,validation,NaN,Wine
