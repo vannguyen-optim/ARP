@@ -1,9 +1,0 @@
-MATLAB 26.1.0.3276743 (R2026a) Update 3
-Platform: MACA64
-Run started: 2026-11-29 14:34:25
-Computation finished: 29-Nov-2026 14:46:49
-Optimization Toolbox 26.1
-Statistics and Machine Learning Toolbox 26.1
-Processor: Apple M4 Pro
-Physical CPU cores: 12
-Memory (GiB): 48
